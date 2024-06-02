@@ -1,4 +1,4 @@
-### dmX Wiki
+# dmX Wiki
 ¡Welcome to the dmX wiki!
 
 Here you can learn more about dmX.
