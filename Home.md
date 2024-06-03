@@ -4,6 +4,15 @@
 Here you can learn more about dmX.
 
 ## Generate events
+You could follow these tutorials to generate events with [Delphes](https://hep-fcc.github.io/fcc-tutorials/main/fast-sim-and-analysis/k4simdelphes/doc/starterkit/FccFastSimDelphes/Readme.html) or [CLD](https://hep-fcc.github.io/fcc-tutorials/main/full-detector-simulations/FCCeeGeneralOverview/FCCeeGeneralOverview.html#running-cld-simulation). 
+Then, after generating the `.root` file, you can convert it into a `json` file by running.
+```sh
+  edm4hep2json -n 10 file_edm4hep.root
+``` 
+you may also pass a type of collection so the output `json` file is smaller and contains only the particles to be visualized.
+ ```sh
+  edm4hep2json -n 10 -l "MCParticles" file_edm4hep.root
+  ```
 
 ## Features
 - Filters: Apply filters to the Monte Carlo particle visualization based on particle properties like mass, charge, or momentum. Also, you may filter by simulator status. 
