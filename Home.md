@@ -48,6 +48,5 @@ We are using this version to release the latest features from eede. Not all feat
 
 You can report bugs or request new features by creating an issue in the [eede repository](https://github.com/key4hep/eede). You can find the links at the information modal, by clicking on the `i` icon on the bottom right corner.
 
-![image](https://github.com/user-attachments/assets/c14ccc52-9336-4d27-b85e-1164ba734c9a)
-
+![image](https://github.com/user-attachments/assets/575eac48-27b9-4800-8543-60bf26a61c13)
 You may also contact us by email directly.
