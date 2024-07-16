@@ -25,7 +25,7 @@ Currently, eede has a main version and a development version.
 
 ### v0.1.0
 
-This version is the first stable version of eede. It has the following features:
+To get to this version, you may simply go to https://key4hep.github.io/eede/. This version is the first stable version of eede. It has the following features:
 
 -   **Filters**: Apply filters to the Monte Carlo particle visualization based on particle properties like mass, charge, or momentum. Also, you may filter by simulator status.
 -   **Event selector**: Select the event to visualize.
@@ -37,7 +37,7 @@ Example:
 
 ### Main development
 
-We are using this version to release the latest features from eede. Not all features are stable, but you can try them out.
+To get to this version, you have to go to https://key4hep.github.io/eede/main/index.html. We are using this version to release the latest features from eede. Not all features are stable, but you can try them out.
 
 -   **New views**: Now, you can visualize many other types of datatypes from `edm4hep`. For example, you can visualize `ReconstructedParticles`, `Clusters`, `Tracks`, `Vertex`, or `ParticleID`.
 -   **Choose between different views**: You can choose between different views in the same event. For example, you can visualize the `MCParticles` and the `ReconstructedParticles` from the same event.
