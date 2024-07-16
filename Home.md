@@ -42,6 +42,8 @@ We are using this version to release the latest features from eede. Not all feat
 -   **New views**: Now, you can visualize many other types of datatypes from `edm4hep`. For example, you can visualize `ReconstructedParticles`, `Clusters`, `Tracks`, `Vertex`, or `ParticleID`.
 -   **Choose between different views**: You can choose between different views in the same event. For example, you can visualize the `MCParticles` and the `ReconstructedParticles` from the same event.
 
+![image](https://github.com/user-attachments/assets/618d4e6f-9289-4d73-9871-cc064d7604f4)
+
 ## Found a bug? Got a feature request?
 
 You can report bugs or request new features by creating an issue in the [eede repository](https://github.com/key4hep/eede). You can find the links at the information modal, by clicking on the `i` icon on the bottom right corner.
