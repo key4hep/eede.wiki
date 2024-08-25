@@ -38,15 +38,18 @@ Example:
 ### [v0.2.0](https://github.com/key4hep/eede/releases/tag/v0.2.0)
 
 -   **Show collection name**: Now you can see the collection where the object comes from when you hover over it.
--   **View information**: You can see the information of the current view by clicking on the `i` icon on the bottom right corner.
+-   **View information**: You can see the information of the current view by clicking on the `i` icon in the bottom right corner.
 
 ### [v1.0](https://github.com/key4hep/eede/releases/tag/v1.0)
 
--   **Use pixi**: eede was pretty slow. So after some discussion, instead of using canvas api, eede now uses pixi.js, a renderer based on WebGL that allows for better event handling and rendering patterns, to prevent overload and high ram consumption.
+-   **Use pixi**: eede was pretty slow. So after some discussion, instead of using Canvas API, eede now uses pixi.js, a renderer based on WebGL that allows for better event handling and rendering patterns, to prevent overload and high RAM consumption.
 
 -   **Filters**: eede finally has filters for all views. You can filter by object properties like charge or mass; or by collection name.
 
--   **Better UX**: You can now load a new edm4hep `json` file not only from the landing page, but also while visualizing.
+-   **Better UX**: You can now load a new edm4hep `json` file not only from the landing page but also while visualizing.
+
+![Selection_001](https://github.com/user-attachments/assets/8b6cc320-f3e9-4178-817c-6b06f1f80983)
+
 
 ### Main development
 
