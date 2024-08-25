@@ -40,16 +40,17 @@ Example:
 -   **Show collection name**: Now you can see the collection where the object comes from when you hover over it.
 -   **View information**: You can see the information of the current view by clicking on the `i` icon on the bottom right corner.
 
+### [v1.0](https://github.com/key4hep/eede/releases/tag/v1.0)
+
+-   **Use pixi**: eede was pretty slow. So after some discussion, instead of using canvas api, eede now uses pixi.js, a renderer based on WebGL that allows for better event handling and rendering patterns, to prevent overload and high ram consumption.
+
+-   **Filters**: eede finally has filters for all views. You can filter by object properties like charge or mass; or by collection name.
+
+-   **Better UX**: You can now load a new edm4hep `json` file not only from the landing page, but also while visualizing.
+
 ### Main development
 
 To get to this version, you have to go to https://key4hep.github.io/eede/main/index.html. We are using this version to release the latest features from eede. Not all features are stable, but you can try them out.
-
--   **New views**: Now, you can visualize many other types of datatypes from `edm4hep`. For example, you can visualize `ReconstructedParticles`, `Clusters`, `Tracks`, `Vertex`, or `ParticleID`.
--   **Choose between different views**: You can choose between different views in the same event. For example, you can visualize the `MCParticles` and the `ReconstructedParticles` from the same event.
-
--   **New architecture**: We started using [pixi.js](https://pixijs.com/) instead of canvas api to render objects. This has allowed us to improve performance when visualizing many particles by a huge margin.
-
-![image](https://github.com/user-attachments/assets/618d4e6f-9289-4d73-9871-cc064d7604f4)
 
 ## Found a bug? Got a feature request?
 
