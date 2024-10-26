@@ -23,22 +23,9 @@ you may also pass a type of collection so the output `json` file is smaller and 
 
 Currently, eede has a release version and a development version.
 
-### [v0.1.0](https://github.com/key4hep/eede/releases/tag/v0.1.0)
+### Main development
 
-This version is the first stable version of eede. It has the following features:
-
--   **Filters**: Apply filters to the Monte Carlo particle visualization based on particle properties like mass, charge, or momentum. Also, you may filter by simulator status.
--   **Event selector**: Select the event to visualize.
--   **PDG toggle**: Show or hide the PDG code of the particles.
-
-Example:
-
-![image](https://github.com/user-attachments/assets/48dafcec-4e3c-4984-bd6a-f485c70ca3a1)
-
-### [v0.2.0](https://github.com/key4hep/eede/releases/tag/v0.2.0)
-
--   **Show collection name**: Now you can see the collection where the object comes from when you hover over it.
--   **View information**: You can see the information of the current view by clicking on the `i` icon in the bottom right corner.
+To get to this version, you have to go to https://key4hep.github.io/eede/main/index.html. We are using this version to release the latest features from eede. Not all features are stable, but you can try them out.
 
 ### [v1.0](https://github.com/key4hep/eede/releases/tag/v1.0)
 
@@ -50,10 +37,22 @@ Example:
 
 ![Selection_001](https://github.com/user-attachments/assets/8b6cc320-f3e9-4178-817c-6b06f1f80983)
 
+### [v0.2.0](https://github.com/key4hep/eede/releases/tag/v0.2.0)
 
-### Main development
+-   **Show collection name**: Now you can see the collection where the object comes from when you hover over it.
+-   **View information**: You can see the information of the current view by clicking on the `i` icon in the bottom right corner.
 
-To get to this version, you have to go to https://key4hep.github.io/eede/main/index.html. We are using this version to release the latest features from eede. Not all features are stable, but you can try them out.
+### [v0.1.0](https://github.com/key4hep/eede/releases/tag/v0.1.0)
+
+This version is the first stable version of eede. It has the following features:
+
+-   **Filters**: Apply filters to the Monte Carlo particle visualization based on particle properties like mass, charge, or momentum. Also, you may filter by simulator status.
+-   **Event selector**: Select the event to visualize.
+-   **PDG toggle**: Show or hide the PDG code of the particles.
+
+Example:
+
+![image](https://github.com/user-attachments/assets/48dafcec-4e3c-4984-bd6a-f485c70ca3a1)
 
 ## Found a bug? Got a feature request?
 
